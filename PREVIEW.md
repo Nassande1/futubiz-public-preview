@@ -10,7 +10,7 @@ Requires Python 3.9+. Run `python3 server.py` and open `http://127.0.0.1:8000/`.
 
 ## GitHub Pages deployment
 
-This repository includes a GitHub Actions workflow that publishes the static files in `public/` to GitHub Pages. If Pages is not enabled for this repository, its owner may need to open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. Write access to repository contents may not grant permission to change these settings; ask the repository owner or an administrator if you cannot access them. This workflow applies only to this repository; the other Futubiz preview repositories use different deployment setups.
+This repository includes a GitHub Actions workflow that publishes the static files in `public/` to GitHub Pages. If Pages is not enabled for this repository, its owner may need to open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. Write access to repository contents may not grant permission to change these settings; ask the repository owner or an administrator if you cannot access them. This setup note applies only to this repository's Pages workflow.
 
 ## Render free preview configuration
 
