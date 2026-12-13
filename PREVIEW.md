@@ -8,6 +8,10 @@ This is a separate copy of the local practice app. It is **not production infras
 
 Requires Python 3.9+. Run `python3 server.py` and open `http://127.0.0.1:8000/`. Run `python3 -m unittest -v test_server test_limits`. Default bind is localhost; `--host` and `--port` override defaults. `PORT` supplies the default port (8000 if unset). No external Python packages or account credentials are needed.
 
+## GitHub Pages deployment
+
+This repository includes a GitHub Actions workflow that publishes the static files in `public/` to GitHub Pages. If Pages is not enabled for this repository, its owner may need to open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. Write access to repository contents may not grant permission to change these settings; ask the repository owner or an administrator if you cannot access them. This workflow applies only to this repository; the other Futubiz preview repositories use different deployment setups.
+
 ## Render free preview configuration
 
 `render.yaml` defines one free Python web service, compiles the script in the build, binds `0.0.0.0`, and reads Render's `PORT`. Render provides HTTPS. Free service availability, quotas, cold starts, sleep behavior and terms can change; verify current platform terms before deploying. The YAML does not create or deploy a service by itself. No repository or public service is created here.
